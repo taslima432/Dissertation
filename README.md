@@ -1,0 +1,1 @@
+This file contains the code for k-means clustering of tenant segmentation. To get the optimum number of cluster elbow method was used. Four cluster were generated and a median decile score analysis were performed to characterise the cluster.
